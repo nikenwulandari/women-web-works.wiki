@@ -18,9 +18,9 @@ If you want to avoid using Homebrew, please refer to [this documentation for alt
 
 ### Windows
 
-Download the Git for Windows Installer from https://gitforwindows.org/.
-Follow the installation steps until it is completed. During installation, choose Git Bash (we will use Git Bash for learning purposes, however, you are free to choose other options).
-Open Windows Command Prompt or Git Bash, then run this command to see if you have successfully installed Git:
+1. Download the Git for Windows Installer from https://gitforwindows.org/.
+1. Follow the installation steps until it is completed. During installation, choose Git Bash (we will use Git Bash for learning purposes, however, you are free to choose other options).
+1. Open Windows Command Prompt or Git Bash, then run this command to see if you have successfully installed Git:
 ```
 git version
 ```
