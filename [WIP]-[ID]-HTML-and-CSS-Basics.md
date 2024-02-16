@@ -57,7 +57,7 @@ Berisi teks yang menunjukkan judul dari halaman web. Title ini akan ditunjukkan 
   </body>
 ```
 Body element menunjukkan konten dari sebuah halaman web.
-Konten di dalam tag <body> inilah yang akan di-render oleh web browser.
+Konten di dalam tag `<body>` inilah yang akan di-render oleh web browser.
 
 ### Attribute pada elemen
 Attribute digunakan untuk mengkonfigurasi atau menentukan behavior dari suatu elemen.
