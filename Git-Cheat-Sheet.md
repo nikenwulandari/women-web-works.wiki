@@ -31,3 +31,62 @@ If you are using Ubuntu or other Debian-based distro, use this command to downlo
 sudo apt install git-all
 ```
 If you are using other distros, please [refer to this documentation](https://git-scm.com/download/linux).
+
+
+## Cloning a Project from a Repository Using HTTPS
+If you want to clone a project from a repository hosted in a platform like Github, GitLab, Bitbucket, etc, follow the following steps to do it using HTTPS.
+
+1. Get the repository URL
+<img width="438" alt="Screenshot 2024-02-17 at 00 58 02" src="https://github.com/nikenwulandari/women-web-works/assets/37244276/ac74cc41-2182-4e0b-878c-6d7e3e374467">
+
+2. Open terminal
+3. Go to the expected folder where you want to clone the project.
+
+```
+cd [FOLDER_PATH]
+```
+4. Run the git clone command
+```
+git clone [url]
+```
+If you prefer SSH over HTTPS, please [refer to this documentation](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/about-ssh) (for GitHub).
+
+
+## Initializing Git to an Existing Project
+1. Open terminal
+1. Go to the project folder
+```
+cd [FOLDER_PATH]
+```
+1. Run the git init command
+```
+git init
+```
+
+
+## Basic Git Commands
+| Action    | Command |
+| -------- | ------- |
+| See remote origin URL  | `git remote -v` |
+| See remote origin and branches | `git remote show origin` |
+|Change remote origin URL | `git remote set-url origin [your-new-url]`    |
+| See your local branch (* means active branch)   | `git branch`   |
+| Move to a different branch | `git checkout [branch-name]`     |
+| Create a new branch    | `git checkout -b [new-branch-name] ` |
+| Set the default remote branch for the current local branch.  | `git push -u origin [branch-name]`    |
+| Stage all changes | `git add .`   |
+| Stage a file    | `git add [file_path]`    |
+| Stage several files | `git add [file_path_1] [file_path_n]`    |
+| Commit the changes | `git commit -m “add commit message here” `    |
+| Push the changes to the origin branch    | `git push`    |
+| Pull changes from the origin branch  | `git pull` |
+| Show all commits in the current branch’s history | `git log`    |
+| Revert a commit    | `git revert [commit_id]`  |
+| Get the latest changes from a branch  | `git rebase [branch_name]`   |
+| Reset to another branch and keep the changes unstaged | `git reset [branch_name]`    |
+| Reset to a commit and keep the changes unstaged    | `git reset [commit_id`]   |
+| Stash the changes in a dirty working directory  | `git stash`   |
+| See the list stack-order of stashed file changes | `git stash list`    |
+| Applying the topmost stash without losing it from the stack    | `git stash apply`   |
+| Poping the topmost stash and deleting it from the stack  | `git stash pop`   |
+
