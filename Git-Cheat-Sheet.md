@@ -90,6 +90,40 @@ git init
 | Applying the topmost stash without losing it from the stack    | `git stash apply`   |
 | Poping the topmost stash and deleting it from the stack  | `git stash pop`   |
 
+
+## Git Flow
+Git Flow is a branching model and workflow for Git that helps teams manage their projects in a structured and organized way. It provides a set of conventions for using Git branches to facilitate collaboration, release management, and feature development. Here's a breakdown of the key components of Git Flow:
+
+**1. Main Branches:**
+
+Git Flow typically defines two main branches:
+* **Master Branch**: This branch represents the official release history of the project. It contains stable, production-ready code.
+* **Develop Branch**: The develop branch is where ongoing development work happens. It's the integration branch for features and fixes, where developers collaborate on new code.
+
+**2. Supporting Branches:**
+
+Git Flow uses several supporting branches to facilitate different aspects of development:
+* **Feature Branches**: Each new feature or enhancement is developed in its own feature branch, branching off from the develop branch. Once the feature is complete, it's merged back into the develop branch.
+* **Release Branches**: When it's time to prepare a new release, a release branch is created from the develop branch. This branch is used to stabilize the code, fix any last-minute issues, and prepare for deployment. Once the release is ready, it's merged into both the master and develop branches.
+* **Hotfix Branches**: Hotfix branches are used to quickly address critical issues or bugs in the production code. They branch off from the master branch, and once the fix is implemented, they're merged back into both the master and develop branches.
+
+**3. Workflow:**
+
+* The Git Flow workflow follows a structured process for managing code changes:
+* New features are developed in feature branches and merged into the develop branch.
+* When it's time to release new features, a release branch is created from the develop branch.
+* The release branch is used for final testing and preparation, then merged into both master and develop.
+* Hotfixes are addressed in separate branches branched off from master, then merged back into both master and develop.
+
+**4. Advantages:**
+
+* Git Flow provides a clear and organized approach to managing development, making it easier to track changes, collaborate effectively, and maintain a stable codebase.
+* It encourages best practices such as feature isolation, code reviews, and release management, leading to higher-quality software and smoother deployment processes.
+
+
+Overall, Git Flow is a powerful framework for teams looking to streamline their Git workflow, manage releases efficiently, and maintain a structured development process.
+
+
 ## Glossary
 **Branch**
 
