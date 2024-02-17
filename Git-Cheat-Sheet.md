@@ -111,6 +111,14 @@ When you start a new project in Git, you use the "init" command to set it up as 
 
 In Git, "origin" is like a nickname for the original version of a project. When you clone a project from somewhere like GitHub, Git automatically sets up a connection to that original version, calling it "origin." It's where your cloned project came from, and where you'll usually send your changes when you're ready to share them.
 
+**Pull Request / Merge Request**
+
+A Pull Request (or Merge Request, depending on the platform) is a way to **propose** changes from one branch of a repository to another. It's like asking the project manager or team leader to review your work before it becomes a permanent part of the project. When you submit a pull request, you're asking someone to review your changes and decide whether to merge them into the main project. It's a crucial step in collaborating with others and ensuring that only high-quality changes are added to the project.
+
+**Repository**
+
+A repository in Git is like a folder that contains all the files and history of your project. It's like a big box where you store everything related to your project, including its files, folders, and the complete record of changes made over time. Think of it as the home base for your project, where you can keep track of its progress, collaborate with others, and safely store your work.
+
 **Stage**
 
 Selecting changes to save in Git.
